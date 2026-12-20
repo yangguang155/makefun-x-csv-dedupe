@@ -1,3 +1,6 @@
+// Entry for the judged CSV dedupe sprint: the text below is the program the
+// judge reads (713 characters, inside the 1..1000 gate); this file only
+// writes it to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `// main.mjs — CSV dedupe in one pass: header once, first occurrence wins.
